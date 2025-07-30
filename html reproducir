@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Reproductor deAudio</title>
+</head>
+<body>
+    <h2>Reproductor de Sonido</h2>
+    <audio controls autoplay loop muted>
+        <source src="ringtones-kill-bill-whistle.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+</body>
+</html>
